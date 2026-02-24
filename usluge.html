@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhotoDino — Usluge</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container topbar">
+    <a class="brand" href="index.html" aria-label="PhotoDino početna">
+      <img src="assets/svg/logo.svg" alt="PhotoDino logotip">
+    </a>
+
+    <button class="nav-toggle" aria-label="Otvori izbornik">
+      ☰
+    </button>
+
+    <nav class="nav" aria-label="Glavna navigacija">
+      <ul>
+        <li><a href="index.html">Početna</a></li>
+        <li><a href="o-nama.html">O nama</a></li>
+        <li><a class="active" href="usluge.html">Usluge</a></li>
+        <li><a href="portfolio.html">Galerija radova</a></li>
+        <li><a href="blog.html">Novosti i savjeti</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <h1>Usluge</h1>
+
+  <p class="kicker">
+    Nudimo fotografske i video usluge prilagođene webu i društvenim mrežama.
+    Svaki projekt planiramo prema namjeni i vizualnom identitetu klijenta.
+  </p>
+
+  <div class="hr"></div>
+
+  <section class="grid cols-3">
+
+    <div class="card">
+      <div class="figure">
+        <img src="assets/img/usluga-1.jpg" alt="Fotografiranje interijera">
+      </div>
+      <div class="hr"></div>
+      <h2>Fotografiranje interijera</h2>
+      <p class="small">
+        Profesionalni prikaz prostora uz pažljivo postavljenu rasvjetu,
+        ravne linije i prirodne tonove.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="figure">
+        <img src="assets/img/usluga-2.jpg" alt="Produkt fotografija">
+      </div>
+      <div class="hr"></div>
+      <h2>Produkt fotografija</h2>
+      <p class="small">
+        Fotografiranje proizvoda u konzistentnom stilu za web shop,
+        katalog ili promotivne objave.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="figure">
+        <img src="assets/img/usluga-3.jpg" alt="Promotivni video">
+      </div>
+      <div class="hr"></div>
+      <h2>Promotivni video</h2>
+      <p class="small">
+        Kratki promotivni video sa zvukom, prijelazima i osnovnim grafičkim elementima.
+      </p>
+    </div>
+
+  </section>
+
+  <div class="hr"></div>
+
+  <section class="card">
+    <h2>Primjer cjenika</h2>
+
+    <p class="small">
+      Cijena ovisi o trajanju, broju materijala i kompleksnosti obrade.
+      Za točnu ponudu javite se putem <a href="kontakt.html">kontakt obrasca</a>.
+    </p>
+
+    <div class="hr"></div>
+
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Paket</th>
+          <th>Opis</th>
+          <th>Trajanje</th>
+          <th>Cijena</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Osnovni</td>
+          <td>10 fotografija + osnovna obrada</td>
+          <td>1 sat</td>
+          <td>60 €</td>
+        </tr>
+        <tr>
+          <td>Napredni</td>
+          <td>25 fotografija + napredna obrada</td>
+          <td>2 sata</td>
+          <td>140 €</td>
+        </tr>
+        <tr>
+          <td>Video</td>
+          <td>Promo video 30–60 s</td>
+          <td>1 dan</td>
+          <td>180 €</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-row">
+    <div class="small">© 2026 PhotoDino</div>
+    <div class="small">E-pošta: <a href="mailto:info@photodino.hr">info@photodino.hr</a></div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.querySelector(".nav-toggle");
+  const nav = document.querySelector(".nav");
+
+  toggle.addEventListener("click", () => {
+    nav.classList.toggle("open");
+  });
+</script>
+
+</body>
+</html>

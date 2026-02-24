@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhotoDino — O nama</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container topbar">
+    <a class="brand" href="index.html" aria-label="PhotoDino početna">
+      <img src="assets/svg/logo.svg" alt="PhotoDino logotip">
+    </a>
+
+    <button class="nav-toggle" aria-label="Otvori izbornik">
+      ☰
+    </button>
+
+    <nav class="nav" aria-label="Glavna navigacija">
+      <ul>
+        <li><a href="index.html">Početna</a></li>
+        <li><a class="active" href="o-nama.html">O nama</a></li>
+        <li><a href="usluge.html">Usluge</a></li>
+        <li><a href="portfolio.html">Galerija radova</a></li>
+        <li><a href="blog.html">Novosti i savjeti</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <h1>O nama</h1>
+
+  <p class="kicker">
+    PhotoDino je kreativni projekt usmjeren na fotografiju, kratki video sadržaj i jednostavne grafičke vizuale.
+    Fokus je na čistom dizajnu, dobrom svjetlu i vizualnoj dosljednosti.
+  </p>
+
+  <div class="hr"></div>
+
+  <section class="grid cols-2">
+    <div>
+      <div class="figure">
+        <img src="assets/img/about.jpg" alt="Radni prostor i priprema za snimanje">
+      </div>
+      <p class="small">
+        Svaki projekt započinje planiranjem — od ideje i kadra do rasvjete i konačne obrade.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Naš pristup</h2>
+      <p class="small">
+        Vjerujemo da je jednostavnost najjači vizualni alat. Dobro postavljen kadar, prirodne boje
+        i uredna obrada stvaraju profesionalan dojam bez pretjerivanja.
+      </p>
+      <p class="small">
+        Naš cilj je isporučiti sadržaj koji izgleda moderno, jasno i spremno za objavu
+        na webu i društvenim mrežama.
+      </p>
+    </div>
+  </section>
+
+  <div class="hr"></div>
+
+  <section class="grid cols-3">
+    <div class="card">
+      <h3>Profesionalan pristup</h3>
+      <p class="small">
+        Organiziran proces rada i poštivanje dogovorenih rokova.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Vizualna dosljednost</h3>
+      <p class="small">
+        Fotografija, video i grafika usklađeni su u jedinstven stil.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Optimizacija</h3>
+      <p class="small">
+        Datoteke su prilagođene webu kako bi se brzo učitavale i zadržale kvalitetu.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-row">
+    <div class="small">© 2026 PhotoDino</div>
+    <div class="small">E-pošta: <a href="mailto:info@photodino.hr">info@photodino.hr</a></div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.querySelector(".nav-toggle");
+  const nav = document.querySelector(".nav");
+
+  toggle.addEventListener("click", () => {
+    nav.classList.toggle("open");
+  });
+</script>
+
+</body>
+</html>

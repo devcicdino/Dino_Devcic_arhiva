@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhotoDino — Kontakt</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container topbar">
+    <a class="brand" href="index.html" aria-label="PhotoDino početna">
+      <img src="assets/svg/logo.svg" alt="PhotoDino logotip">
+    </a>
+
+    <button class="nav-toggle" aria-label="Otvori izbornik">
+      ☰
+    </button>
+
+    <nav class="nav" aria-label="Glavna navigacija">
+      <ul>
+        <li><a href="index.html">Početna</a></li>
+        <li><a href="o-nama.html">O nama</a></li>
+        <li><a href="usluge.html">Usluge</a></li>
+        <li><a href="portfolio.html">Galerija radova</a></li>
+        <li><a href="blog.html">Novosti i savjeti</a></li>
+        <li><a class="active" href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <h1>Kontakt</h1>
+  <p class="kicker">
+    Pošaljite osnovne podatke i kratki opis: što snimamo, lokaciju, okvirni datum i gdje će se sadržaj objavljivati
+    (web / društvene mreže).
+  </p>
+
+  <div class="hr"></div>
+
+  <section class="grid cols-2" aria-label="Kontakt i video">
+    <div class="card">
+      <h2>Kontakt obrazac</h2>
+
+      <form class="form" action="#" method="post">
+        <div style="margin-bottom:12px;">
+          <label for="ime">Ime i prezime</label>
+          <input class="input" type="text" id="ime" name="ime" placeholder="npr. Dino Devčić" required>
+        </div>
+
+        <div style="margin-bottom:12px;">
+          <label for="email">Adresa e-pošte</label>
+          <input class="input" type="email" id="email" name="email" placeholder="npr. korisnik@mail.com" required>
+        </div>
+
+        <div style="margin-bottom:12px;">
+          <label for="usluga">Odabir usluge</label>
+          <select class="select" id="usluga" name="usluga" required>
+            <option value="" selected disabled>Odaberite...</option>
+            <option>Fotografiranje interijera</option>
+            <option>Produkt fotografija</option>
+            <option>Promotivni video</option>
+            <option>Kombinirani paket</option>
+          </select>
+        </div>
+
+        <div style="margin-bottom:12px;">
+          <label for="poruka">Poruka</label>
+          <textarea class="textarea" id="poruka" name="poruka" placeholder="Napišite lokaciju, datum i cilj sadržaja..." required></textarea>
+        </div>
+
+        <button class="btn primary" type="submit">Pošalji</button>
+
+        <p class="small" style="margin-top:12px;">
+          Ili direktno na e-poštu: <a href="mailto:info@photodino.hr">info@photodino.hr</a>
+        </p>
+      </form>
+    </div>
+
+    <div class="card" id="video">
+      <h2>Promotivni video</h2>
+
+      <video class="media" controls preload="metadata">
+        <source src="assets/video/promo.mp4" type="video/mp4">
+        Vaš preglednik ne podržava video element.
+      </video>
+
+      <div class="hr"></div>
+
+      <h3>Lokacija</h3>
+      <div class="figure" style="aspect-ratio:16/10;">
+        <iframe
+          title="Karta"
+          src="https://www.google.com/maps?q=Rijeka&output=embed"
+          width="100%" height="100%" style="border:0;"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+
+      <p class="small" style="margin-top:10px;">
+        Radimo na području Rijeke i okolice, a po dogovoru i u drugim gradovima.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-row">
+    <div class="small">© 2026 PhotoDino</div>
+    <div class="small">E-pošta: <a href="mailto:info@photodino.hr">info@photodino.hr</a></div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.querySelector(".nav-toggle");
+  const nav = document.querySelector(".nav");
+
+  toggle.addEventListener("click", () => {
+    nav.classList.toggle("open");
+  });
+</script>
+
+</body>
+</html>
